@@ -1,0 +1,24 @@
+<html>
+    <head>
+        
+    </head>
+    <body>
+       <input type="number"id="number"/><br>
+       <button onclick="oloh()">calculate</button>
+       <p id="demo"></p>
+       <script>
+           function oloh(){
+            let n=Number(document.getElementById("number").value);
+            let i=1, s=0;
+            while(i<=n){
+                if(i%3===0){
+                    s++;
+                }
+                i++;
+            }
+            document.getElementById("demo").innerHTML=s;
+           }
+       </script>
+       <li><a href="7a kh.enguuner.html">1 ees n hurtleh 4t huvaagdah toog nemeh too</a></li>
+    </body>
+</html>
